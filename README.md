@@ -31,10 +31,10 @@ Seja bem-vindo ao meu perfil! Sou **Desenvolvedor Python & Estudante de Engenhar
 
 ### 📊 Minhas Estatísticas no GitHub
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/dlorodrigues/dlorodrigues/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/dlorodrigues/dlorodrigues/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+<p align="center">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dlorodrigues&theme=dracula" alt="Perfil" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dlorodrigues&theme=dracula" alt="Linguagens" />
+</p>
 
 ---
 *💡 "A melhor forma de prever o futuro é construí-lo através do código."*
